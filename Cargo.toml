@@ -1,0 +1,6 @@
+[package]
+name = "si-morse-theory"
+version = "0.1.0"
+edition = "2021"
+description = "Morse theory for agent state landscapes — critical points determine fleet topology changes"
+license = "MIT"
